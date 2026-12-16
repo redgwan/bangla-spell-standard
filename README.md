@@ -8,7 +8,7 @@
 
 <br>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 ![Language: Bengali](https://img.shields.io/badge/Language-Bengali-blue.svg)
 ![Rules: Bangla Academy](https://img.shields.io/badge/Rules-Bangla%20Academy-green.svg)
 [![Repository](https://img.shields.io/badge/Repository-bangla--spell--standard-blue.svg)](https://github.com/redgwan/bangla-spell-standard)
@@ -434,7 +434,7 @@
 
 ## লাইসেন্স
 
-এই রেপোজিটরির সাজসজ্জা ও সম্পাদনা [MIT License](LICENSE)-এর অধীনে প্রকাশিত। মূল নিয়মাবলির উৎস বাংলা একাডেমি — বিস্তারিত জানতে উপরের [উৎস](#উৎস) অংশ দেখুন।
+এই রেপোজিটরির বিষয়বস্তু [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) লাইসেন্সের অধীনে প্রকাশিত। এই লাইসেন্সের শর্তে আপনি বিষয়বস্তুটি অবাধে অনুলিপি, বিতরণ ও রূপান্তর করতে পারবেন — তবে যথাযথ কৃতিত্বসহ বাংলা একাডেমির নাম উল্লেখ করতে হবে এবং লাইসেন্সের লিংক দিতে হবে। মূল নিয়মাবলি বাংলা একাডেমির প্রকাশনা থেকে সংকলিত; বিস্তারিত জানতে উপরের [উৎস](#উৎস) অংশ দেখুন।
 
 ## অবদান
 

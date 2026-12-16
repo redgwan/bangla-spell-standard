@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Language: Bengali](https://img.shields.io/badge/Language-Bengali-blue.svg)](#)
-[![Rules: Bangla Academy](https://img.shields.io/badge/Rules-Bangla%20Academy-green.svg)](https://esales.banglaacademy.gov.bd/book/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%AE)
+![Rules: Bangla Academy](https://img.shields.io/badge/Rules-Bangla%20Academy-green.svg)
 
 </div>
 
@@ -26,7 +26,6 @@
 
 - **বই:** বাংলা একাডেমি প্রমিত বাংলা বানানের নিয়ম
 - **প্রকাশক:** বাংলা একাডেমি
-- **অনলাইন উৎস:** [esales.banglaacademy.gov.bd](https://esales.banglaacademy.gov.bd/book/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%AE)
 
 ## সূচিপত্র
 

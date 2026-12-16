@@ -49,7 +49,7 @@
 
 - **বই:** বাংলা একাডেমি প্রমিত বাংলা বানানের নিয়ম
 - **প্রকাশক:** বাংলা একাডেমি
-- **মূল পাঠ্য (সরল মার্কডাউন):** [assets/bangla-academy-spelling-rules.md](assets/bangla-academy-spelling-rules.md)
+- **মূল পাঠ্য (সরল মার্কডাউন):** [assets/bangla-spell-rules.md](assets/bangla-spell-rules.md)
 
 ## সূচিপত্র
 
